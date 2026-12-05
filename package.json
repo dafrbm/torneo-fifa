@@ -1,0 +1,10 @@
+{
+  "name": "torneo-fifa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gestor de torneo FIFA (Suizo, grupos y eliminación directa) con inscripción abierta, desplegable en Vercel",
+  "engines": {
+    "node": ">=18"
+  }
+}
